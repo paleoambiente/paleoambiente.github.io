@@ -6,9 +6,6 @@ main:
   - title: "Publicaciones"
     url: /publications/
     
-  - title: "CV"
-    url: /cv/
-    
   - title: "Contacto"
     url: /contact/
     
