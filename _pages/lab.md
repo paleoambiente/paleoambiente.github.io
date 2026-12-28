@@ -147,7 +147,7 @@ author_profile: true
 <div class="team-card">
   <img src="/images/mario.jpg" alt="Mario Cárdenas Gatica" class="team-img">
   <h3 class="team-name">Mario Cárdenas Gatica, MSc</h3>
-  <div class="team-role">Geólogo Colaborador - Especialista en Riesgos Geológicos y SIG</div>
+  <div class="team-role">Geólogo Consultor- Especialista en Riesgos Geológicos, SIG y monitoreos paleontológicos</div>
   <div class="badge-container">
     <span class="team-badge">Área Geología, Riesgos & Paleontología</span>
   </div>
