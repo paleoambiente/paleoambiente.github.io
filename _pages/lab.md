@@ -143,6 +143,19 @@ author_profile: true
   </p>
 </div>
 
+<!-- Tarjeta Mario Cárdenas -->
+<div class="team-card">
+  <img src="/images/mario.jpg" alt="Mario Cárdenas Gatica" class="team-img">
+  <h3 class="team-name">Mario Cárdenas Gatica, MSc</h3>
+  <div class="team-role">Geólogo Colaborador - Especialista en Riesgos Geológicos y SIG</div>
+  <div class="badge-container">
+    <span class="team-badge">Área Geología, Riesgos & Paleontología</span>
+  </div>
+  <p>
+    <b>Geólogo (UNAB) con Máster en Geología Aplicada a la Ingeniería y el Medio Ambiente (Universidad de Zaragoza, España).</b> Especialista en riesgos geológicos y estabilidad de taludes mediante técnicas como fotogrametría, GNSS e InSAR, con manejo avanzado de ArcGIS Pro y QGIS. Ha trabajado como monitor paleontológico en la Línea 7 del Metro de Santiago y en parques eólicos y fotovoltaicos, elaborando cartografía SIG e informes PAS para el SEIA.
+  </p>
+</div>
+
 <!-- Tarjeta Jose Cabello (Agregado para completar el equipo que usas en cotizaciones) -->
 <div class="team-card">
   <img src="/images/carlos6.jpg" alt="Jose Cabello" class="team-img">
