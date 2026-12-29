@@ -19,32 +19,19 @@ author_profile: true
     line-height: 1.65;
   }
 
-  .news-intro {
-    background: var(--tint);
-    border-left: 3px solid var(--accent);
-    padding: 1.1rem 1.4rem;
-    margin-bottom: 2rem;
-    color: #1e293b;
-  }
-
-  .news-intro p {
-    margin: 0;
-  }
-
   .news-card {
     background: var(--surface);
     border: 1px solid var(--line);
     border-top: 4px solid var(--accent);
     border-radius: 6px;
     overflow: hidden;
-    margin-bottom: 2.25rem;
+    margin-bottom: 2rem;
     box-shadow: 0 8px 24px -10px rgba(15, 23, 42, 0.14);
   }
 
   .news-hero {
     display: grid;
-    grid-template-columns: 1.15fr 0.85fr;
-    gap: 0;
+    grid-template-columns: 1.2fr 0.8fr;
     background: #0f172a;
     color: #f8fafc;
   }
@@ -56,7 +43,7 @@ author_profile: true
   }
 
   .news-hero-content {
-    padding: 2rem;
+    padding: 1.6rem 1.8rem;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -67,120 +54,73 @@ author_profile: true
     flex-wrap: wrap;
     gap: 0.5rem;
     align-items: center;
-    margin-bottom: 0.85rem;
+    margin-bottom: 0.7rem;
   }
 
   .news-tag {
-    display: inline-block;
     font-size: 0.72rem;
     font-weight: 700;
     letter-spacing: 0.05em;
     text-transform: uppercase;
     background: var(--accent);
     color: #ffffff;
-    padding: 0.25rem 0.6rem;
+    padding: 0.22rem 0.55rem;
     border-radius: 2px;
   }
 
   .news-date {
-    font-size: 0.85rem;
+    font-size: 0.84rem;
     color: #cbd5e1;
   }
 
   .news-title {
-    margin: 0 0 0.75rem;
-    font-size: 1.55rem;
+    margin: 0;
+    font-size: 1.4rem;
     line-height: 1.25;
     font-weight: 700;
     color: #ffffff;
   }
 
-  .news-subtitle {
-    margin: 0;
-    font-size: 0.98rem;
-    color: #e2e8f0;
-  }
-
   .news-hero-media {
-    position: relative;
-    min-height: 240px;
+    min-height: 180px;
     background: #1e293b;
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 1rem;
+    padding: 0.9rem;
   }
 
-  /* Imagen externa con respaldo limpio si el navegador bloquea el hotlink */
   .news-hero-media img {
     width: 100%;
     height: 100%;
-    max-height: 300px;
+    max-height: 220px;
     object-fit: cover;
     border-radius: 4px;
     border: 1px solid rgba(255, 255, 255, 0.15);
   }
 
   .news-body {
-    padding: 1.85rem 2rem;
+    padding: 1.4rem 1.8rem 1.6rem;
   }
 
   .news-body p {
-    margin: 0 0 1.1rem;
+    margin: 0 0 1rem;
     color: #334155;
-  }
-
-  .news-highlights {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 1rem;
-    margin: 1.5rem 0;
-  }
-
-  @media (max-width: 720px) {
-    .news-highlights {
-      grid-template-columns: 1fr;
-    }
-  }
-
-  .highlight-box {
-    background: var(--tint);
-    border: 1px solid #e2e8f0;
-    border-left: 3px solid var(--accent);
-    border-radius: 4px;
-    padding: 0.9rem 1rem;
-  }
-
-  .highlight-label {
-    font-size: 0.72rem;
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
-    font-weight: 700;
-    color: var(--accent);
-    margin-bottom: 0.25rem;
-  }
-
-  .highlight-value {
-    font-size: 0.95rem;
-    font-weight: 600;
-    color: var(--ink);
   }
 
   .news-actions {
     display: flex;
     flex-wrap: wrap;
     gap: 0.75rem;
-    margin-top: 1.5rem;
-    padding-top: 1.25rem;
-    border-top: 1px solid #e2e8f0;
+    margin-top: 1rem;
   }
 
   .btn-primary,
   .btn-secondary {
     display: inline-block;
-    padding: 0.6rem 1.1rem;
+    padding: 0.55rem 1rem;
     border-radius: 4px;
-    font-size: 0.9rem;
+    font-size: 0.88rem;
     font-weight: 600;
     text-decoration: none;
   }
@@ -208,64 +148,30 @@ author_profile: true
 </style>
 
 <div class="news-page">
-  <div class="news-intro">
-    <p>
-      Hitos científicos, participación en congresos internacionales y novedades de <strong>Paleoambiente SpA</strong> en geología, paleontología aplicada y patrimonio natural.
-    </p>
-  </div>
-
-  <!-- Noticia Destacada: SLIC 2027 -->
   <article class="news-card">
     <div class="news-hero">
       <div class="news-hero-content">
         <div class="news-meta">
-          <span class="news-tag">Congreso Internacional</span>
+          <span class="news-tag">Congreso</span>
           <span class="news-date">Diciembre 2026</span>
         </div>
         <h2 class="news-title">
-          Paleoambiente SpA participa en la organización del VI Simposio Latinoamericano de Icnología (SLIC 2027)
+          Dr. Manuel Rojas integra el comité organizador del SLIC 2027
         </h2>
-        <p class="news-subtitle">
-          El encuentro reunirá a especialistas internacionales en Concepción, Chile, consolidando el liderazgo técnico y científico de nuestro equipo en el estudio de trazas fósiles.
-        </p>
       </div>
 
       <div class="news-hero-media">
-        <!-- Carga de imagen/banner desde el sitio oficial o respaldo externo -->
         <img
           src="https://slic2027.netlify.app/images/banner.jpg"
-          alt="VI Simposio Latinoamericano de Icnología - SLIC 2027, Concepción, Chile"
-          onerror="this.onerror=null;this.src='https://placehold.co/800x520/0f4c81/ffffff?text=SLIC+2027+%7C+Concepci%C3%B3n,+Chile';"
+          alt="SLIC 2027 - Concepción, Chile"
+          onerror="this.onerror=null;this.src='https://placehold.co/800x480/0f4c81/ffffff?text=SLIC+2027+%7C+Concepci%C3%B3n,+Chile';"
         >
       </div>
     </div>
 
     <div class="news-body">
       <p>
-        Nos enorgullece anunciar que nuestro profesional <strong>Dr. Manuel Andrés Rojas Manríquez</strong> (o reemplaza por el nombre que corresponda) forma parte del equipo organizador del <strong>VI Simposio Latinoamericano de Icnología (SLIC 2027)</strong>, uno de los eventos más relevantes de la especialidad en Latinoamérica.
-      </p>
-
-      <p>
-        El simposio se desarrollará en la <strong>Universidad Andrés Bello, sede Concepción</strong>, convocando a investigadores, académicos y consultores dedicados al estudio e interpretación del registro icnológico (trazas fósiles en ambientes continentales y marinos) mediante presentaciones orales y pósters.
-      </p>
-
-      <div class="news-highlights">
-        <div class="highlight-box">
-          <div class="highlight-label">Fechas</div>
-          <div class="highlight-value">3 al 8 de mayo de 2027</div>
-        </div>
-        <div class="highlight-box">
-          <div class="highlight-label">Sede</div>
-          <div class="highlight-value">UNAB, Concepción, Chile</div>
-        </div>
-        <div class="highlight-box">
-          <div class="highlight-label">Modalidad</div>
-          <div class="highlight-value">Ponencias orales y pósters</div>
-        </div>
-      </div>
-
-      <p>
-        Esta participación refleja el vínculo permanente de <strong>Paleoambiente SpA</strong> con la investigación de frontera, lo que nos permite trasladar rigor científico actualizado a los proyectos ambientales, líneas de base y monitoreos paleontológicos de nuestros clientes.
+        El <strong>Dr. Manuel Andrés Rojas Manríquez</strong> forma parte del equipo organizador del <strong>VI Simposio Latinoamericano de Icnología (SLIC 2027)</strong>, que se realizará del <strong>3 al 8 de mayo de 2027</strong> en la <strong>Universidad Andrés Bello, sede Concepción, Chile</strong>.
       </p>
 
       <div class="news-actions">
