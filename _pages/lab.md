@@ -90,7 +90,7 @@ author_profile: true
     border: 1px solid var(--line);
     border-top: 3px solid var(--accent);
     border-radius: 4px;
-    padding: 1.5rem;
+    padding: 1.75rem 1.5rem 1.5rem;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -98,49 +98,52 @@ author_profile: true
 
   .member-card--collab {
     border-top-color: #64748b;
-    padding: 1.25rem;
+    padding: 1.5rem 1.25rem 1.25rem;
   }
 
   .member-head {
     display: flex;
+    flex-direction: column;
     align-items: center;
-    gap: 1rem;
-    margin-bottom: 1rem;
+    text-align: center;
+    gap: 0.9rem;
+    margin-bottom: 1.1rem;
   }
 
   .member-photo {
-    width: 76px;
-    height: 76px;
+    width: 150px;
+    height: 150px;
     border-radius: 50%;
     object-fit: cover;
     object-position: center top;
     flex-shrink: 0;
-    border: 1px solid var(--line);
+    border: 2px solid var(--line);
+    box-shadow: 0 4px 10px -2px rgba(15, 23, 42, 0.12);
   }
 
   .member-card--collab .member-photo {
-    width: 64px;
-    height: 64px;
+    width: 130px;
+    height: 130px;
   }
 
   .member-name {
     margin: 0 0 0.2rem;
-    font-size: 1.08rem;
+    font-size: 1.12rem;
     font-weight: 700;
     color: var(--ink);
     line-height: 1.25;
   }
 
   .member-role {
-    font-size: 0.88rem;
+    font-size: 0.9rem;
     font-weight: 600;
     color: var(--accent);
-    margin-bottom: 0.45rem;
+    margin-bottom: 0.5rem;
   }
 
   .member-card--collab .member-role {
     color: #334155;
-    font-size: 0.84rem;
+    font-size: 0.86rem;
   }
 
   .member-tag {
@@ -151,7 +154,7 @@ author_profile: true
     text-transform: uppercase;
     color: var(--accent);
     background: var(--accent-soft);
-    padding: 0.2rem 0.55rem;
+    padding: 0.22rem 0.6rem;
     border-radius: 2px;
   }
 
@@ -172,10 +175,11 @@ author_profile: true
   }
 
   .member-links {
-    margin-top: 1rem;
+    margin-top: 1.1rem;
     padding-top: 0.75rem;
     border-top: 1px solid #e2e8f0;
     font-size: 0.85rem;
+    text-align: center;
   }
 
   .member-links a {
@@ -208,7 +212,7 @@ author_profile: true
           <img src="/images/manu2.jpeg" alt="Dr. Manuel Andrés Rojas Manríquez" class="member-photo">
           <div>
             <h3 class="member-name">Dr. Manuel Andrés Rojas Manríquez</h3>
-            <div class="member-role">Representante Legal </div>
+            <div class="member-role">Representante Legal</div>
             <span class="member-tag">Geólogo Paleontólogo</span>
           </div>
         </div>
@@ -227,7 +231,7 @@ author_profile: true
           <img src="/images/monitoreo1.jpeg" alt="Carlos Asenjo Fernandoy" class="member-photo">
           <div>
             <h3 class="member-name">Carlos Asenjo Fernandoy</h3>
-            <div class="member-role">Consultor On Demand </div>
+            <div class="member-role">Consultor On Demand</div>
             <span class="member-tag">Geólogo especialista en Paleontología</span>
           </div>
         </div>
@@ -299,23 +303,3 @@ author_profile: true
         <p class="member-bio">
           Supervisión continua de movimientos de tierras, sistematización de registros de terreno y apoyo en capacitaciones a trabajadores.
         </p>
-      </div>
-    </article>
-
-    <article class="member-card member-card--collab">
-      <div>
-        <div class="member-head">
-          <img src="/images/javi.jpeg" alt="Javiera Retamal" class="member-photo">
-          <div>
-            <h3 class="member-name">Javiera Retamal</h3>
-            <div class="member-role">Profesional Colaboradora de Terreno</div>
-            <span class="member-tag">Geología &amp; Paleontología</span>
-          </div>
-        </div>
-        <p class="member-bio">
-          Supervisión paleontológica continua en frentes de obra, líneas de base, sistematización de registros y charlas técnicas.
-        </p>
-      </div>
-    </article>
-  </div>
-</div>
