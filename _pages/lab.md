@@ -67,7 +67,7 @@ author_profile: true
   /* Grillas */
   .grid-titulares {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 1.5rem;
   }
 
@@ -77,8 +77,13 @@ author_profile: true
     gap: 1.25rem;
   }
 
+  @media (max-width: 980px) {
+    .grid-titulares {
+      grid-template-columns: 1fr;
+    }
+  }
+
   @media (max-width: 820px) {
-    .grid-titulares,
     .grid-colaboradores {
       grid-template-columns: 1fr;
     }
@@ -112,7 +117,7 @@ author_profile: true
 
   /* Foto rectangular editorial con doble marco */
   .member-photo {
-    width: 185px;
+    width: 170px;
     aspect-ratio: 4 / 5;
     height: auto;
     border-radius: 8px;
@@ -131,14 +136,14 @@ author_profile: true
 
   .member-name {
     margin: 0 0 0.2rem;
-    font-size: 1.12rem;
+    font-size: 1.08rem;
     font-weight: 700;
     color: var(--ink);
     line-height: 1.25;
   }
 
   .member-role {
-    font-size: 0.9rem;
+    font-size: 0.88rem;
     font-weight: 600;
     color: var(--accent);
     margin-bottom: 0.5rem;
@@ -151,7 +156,7 @@ author_profile: true
 
   .member-tag {
     display: inline-block;
-    font-size: 0.74rem;
+    font-size: 0.72rem;
     font-weight: 600;
     letter-spacing: 0.03em;
     text-transform: uppercase;
@@ -168,7 +173,7 @@ author_profile: true
 
   .member-bio {
     margin: 0;
-    font-size: 0.94rem;
+    font-size: 0.92rem;
     color: #334155;
     text-align: left;
   }
@@ -246,6 +251,22 @@ author_profile: true
         <a href="https://cl.linkedin.com/in/carlos-asenjo-fernandoy-3b3857155" target="_blank" rel="noopener">LinkedIn</a>
       </div>
     </article>
+
+    <article class="member-card">
+      <div>
+        <div class="member-head">
+          <img src="/images/mario.jpg" alt="Mario Cárdenas Gatica, MSc" class="member-photo">
+          <div>
+            <h3 class="member-name">Mario Cárdenas Gatica, MSc</h3>
+            <div class="member-role">Riesgos Geológicos, SIG y Monitoreo</div>
+            <span class="member-tag">UNAB · Univ. de Zaragoza</span>
+          </div>
+        </div>
+        <p class="member-bio">
+          Máster en Geología Aplicada a la Ingeniería y el Medio Ambiente. Estabilidad de taludes (fotogrametría, GNSS, InSAR), ArcGIS Pro/QGIS avanzados, monitoreo paleontológico (Línea 7 Metro, eólicos/fotovoltaicos) y cartografía/PAS SEIA.
+        </p>
+      </div>
+    </article>
   </div>
 
   <div class="team-section-head">
@@ -274,22 +295,6 @@ author_profile: true
       </div>
       <div class="member-links">
         <a href="https://cl.linkedin.com/in/martinadannenberg" target="_blank" rel="noopener">LinkedIn</a>
-      </div>
-    </article>
-
-    <article class="member-card member-card--collab">
-      <div>
-        <div class="member-head">
-          <img src="/images/mario.jpg" alt="Mario Cárdenas Gatica, MSc" class="member-photo">
-          <div>
-            <h3 class="member-name">Mario Cárdenas Gatica, MSc</h3>
-            <div class="member-role">Riesgos Geológicos, SIG y Monitoreo</div>
-            <span class="member-tag">UNAB · Univ. de Zaragoza</span>
-          </div>
-        </div>
-        <p class="member-bio">
-          Máster en Geología Aplicada a la Ingeniería y el Medio Ambiente. Estabilidad de taludes (fotogrametría, GNSS, InSAR), ArcGIS Pro/QGIS avanzados, monitoreo paleontológico (Línea 7 Metro, eólicos/fotovoltaicos) y cartografía/PAS SEIA.
-        </p>
       </div>
     </article>
 
