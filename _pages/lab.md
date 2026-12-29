@@ -208,8 +208,8 @@ author_profile: true
           <img src="/images/manu2.jpeg" alt="Dr. Manuel Andrés Rojas Manríquez" class="member-photo">
           <div>
             <h3 class="member-name">Dr. Manuel Andrés Rojas Manríquez</h3>
-            <div class="member-role">Representante Legal · Paleontólogo</div>
-            <span class="member-tag">Titular Acreditado CMN</span>
+            <div class="member-role">Representante Legal </div>
+            <span class="member-tag">Geólogo Paleontólogo</span>
           </div>
         </div>
         <p class="member-bio">
@@ -227,8 +227,8 @@ author_profile: true
           <img src="/images/monitoreo1.jpeg" alt="Carlos Asenjo Fernandoy" class="member-photo">
           <div>
             <h3 class="member-name">Carlos Asenjo Fernandoy</h3>
-            <div class="member-role">Consultor On Demand · Geólogo</div>
-            <span class="member-tag">Titular Acreditado CMN</span>
+            <div class="member-role">Consultor On Demand </div>
+            <span class="member-tag">Geólogo especialista en Paleontología</span>
           </div>
         </div>
         <p class="member-bio">
