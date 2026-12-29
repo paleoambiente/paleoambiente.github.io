@@ -303,3 +303,23 @@ author_profile: true
         <p class="member-bio">
           Supervisión continua de movimientos de tierras, sistematización de registros de terreno y apoyo en capacitaciones a trabajadores.
         </p>
+      </div>
+    </article>
+
+    <article class="member-card member-card--collab">
+      <div>
+        <div class="member-head">
+          <img src="/images/javi.jpeg" alt="Javiera Retamal" class="member-photo">
+          <div>
+            <h3 class="member-name">Javiera Retamal</h3>
+            <div class="member-role">Profesional Colaboradora de Terreno</div>
+            <span class="member-tag">Geología &amp; Paleontología</span>
+          </div>
+        </div>
+        <p class="member-bio">
+          Supervisión paleontológica continua en frentes de obra, líneas de base, sistematización de registros y charlas técnicas.
+        </p>
+      </div>
+    </article>
+  </div>
+</div>
