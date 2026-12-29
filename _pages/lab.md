@@ -106,24 +106,27 @@ author_profile: true
     flex-direction: column;
     align-items: center;
     text-align: center;
-    gap: 0.9rem;
-    margin-bottom: 1.1rem;
+    gap: 1rem;
+    margin-bottom: 1.15rem;
   }
 
+  /* Foto rectangular editorial con doble marco */
   .member-photo {
-    width: 150px;
-    height: 150px;
-    border-radius: 50%;
+    width: 185px;
+    aspect-ratio: 4 / 5;
+    height: auto;
+    border-radius: 8px;
     object-fit: cover;
     object-position: center top;
     flex-shrink: 0;
-    border: 2px solid var(--line);
-    box-shadow: 0 4px 10px -2px rgba(15, 23, 42, 0.12);
+    background: #ffffff;
+    padding: 4px;
+    border: 1px solid var(--line);
+    box-shadow: 0 8px 20px -8px rgba(15, 23, 42, 0.2);
   }
 
   .member-card--collab .member-photo {
-    width: 130px;
-    height: 130px;
+    width: 155px;
   }
 
   .member-name {
