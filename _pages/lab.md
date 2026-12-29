@@ -168,3 +168,16 @@ author_profile: true
     Profesional del área de geociencias enfocado en la supervisión continua de frentes de movimiento de tierras, sistematización de registros de terreno y apoyo técnico en charlas de capacitación para trabajadores.
   </p>
 </div>
+
+<!-- Tarjeta Jose Cabello (Agregado para completar el equipo que usas en cotizaciones) -->
+<div class="team-card">
+  <img src="/images/javi.jpeg" alt="Javiera Retamal" class="team-img">
+  <h3 class="team-name">Javiera Retamal</h3>
+  <div class="team-role">Profesional Colaborador de Terreno</div>
+  <div class="badge-container">
+    <span class="team-badge">Área Geología & Paleontología</span>
+  </div>
+  <p>
+    Profesional del área de geociencias enfocado en la supervisión paleontológica continua de frentes de movimiento de tierras, sistematización de registros de terreno, líneas de base y apoyo técnico en charlas de capacitación para trabajadores.
+  </p>
+</div>
