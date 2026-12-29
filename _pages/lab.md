@@ -304,7 +304,7 @@ author_profile: true
           <img src="/images/carlos6.jpg" alt="Jose Cabello" class="member-photo">
           <div>
             <h3 class="member-name">Jose Cabello</h3>
-            <div class="member-role">Profesional Colaborador de Terreno</div>
+            <div class="member-role">Geólogo Colaborador de Terreno</div>
             <span class="member-tag">Geología &amp; Paleontología</span>
           </div>
         </div>
@@ -320,7 +320,7 @@ author_profile: true
           <img src="/images/javi.jpeg" alt="Javiera Retamal" class="member-photo">
           <div>
             <h3 class="member-name">Javiera Retamal</h3>
-            <div class="member-role">Profesional Colaboradora de Terreno</div>
+            <div class="member-role">Geóloga Colaboradora de Terreno</div>
             <span class="member-tag">Geología &amp; Paleontología</span>
           </div>
         </div>
