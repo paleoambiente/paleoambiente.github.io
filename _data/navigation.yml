@@ -12,8 +12,8 @@ main:
   - title: "Quienes somos"
     url: /lab/
     
-  #- title: "Join"
-  #  url: /join/    
+  - title: "Noticias"
+    url: /noticias/    
     
  # - title: "Podcast"
   #  url: /rocadictos/   
