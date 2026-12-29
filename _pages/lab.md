@@ -197,7 +197,7 @@ author_profile: true
   </div>
 
   <div class="team-section-head">
-    <h2>Profesionales Titulares</h2>
+    <h2>Equipo profesional</h2>
     <span class="team-section-note">Res. Ex. N° 650/2022 CMN</span>
   </div>
 
