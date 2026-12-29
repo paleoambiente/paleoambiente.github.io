@@ -257,9 +257,9 @@ author_profile: true
         <div class="member-head">
           <img src="/images/mario.jpg" alt="Mario Cárdenas Gatica, MSc" class="member-photo">
           <div>
-            <h3 class="member-name">Mario Cárdenas Gatica, MSc</h3>
-            <div class="member-role">Riesgos Geológicos, SIG y Monitoreo</div>
-            <span class="member-tag">UNAB · Univ. de Zaragoza</span>
+            <h3 class="member-name">Ms Mario Cárdenas Gatica, MSc</h3>
+            <div class="member-role">Consultor on demand</div>
+            <span class="member-tag">Geólogo Máster  Univ. de Zaragoza</span>
           </div>
         </div>
         <p class="member-bio">
