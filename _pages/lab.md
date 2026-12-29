@@ -3,181 +3,319 @@ layout: archive
 title: "Nuestro Equipo de expertos"
 permalink: /lab/
 author_profile: true
-
 ---
 
 <style>
-  /* Contenedor y textos */
-  p, .bio-text {
-    text-align: justify;
-    font-size: large;
+  .team-page {
+    --ink: #0f172a;
+    --muted: #475569;
+    --line: #cbd5e1;
+    --surface: #ffffff;
+    --tint: #f8fafc;
+    --accent: #0f4c81;
+    --accent-soft: #eef4f9;
+    color: var(--ink);
+    font-size: 1rem;
+    line-height: 1.6;
   }
 
-  /* Estilos de tarjetas de equipo */
-  .team-card {
-    background-color: #ffffff;
-    border: 1px solid #e2e8f0;
-    border-radius: 8px;
+  .team-lead {
+    background: var(--tint);
+    border-left: 3px solid var(--accent);
+    padding: 1.25rem 1.5rem;
+    margin-bottom: 2.25rem;
+    color: #1e293b;
+  }
+
+  .team-lead p {
+    margin: 0;
+    text-align: left;
+  }
+
+  .team-section-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.5rem 1rem;
+    border-bottom: 1.5px solid var(--ink);
+    padding-bottom: 0.6rem;
+    margin: 2.5rem 0 1.25rem;
+  }
+
+  .team-section-head h2 {
+    margin: 0;
+    font-size: 1.25rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+  }
+
+  .team-section-note {
+    font-size: 0.85rem;
+    color: var(--muted);
+    font-weight: 500;
+  }
+
+  .team-governance {
+    font-size: 0.95rem;
+    color: var(--muted);
+    margin: 0 0 1.5rem;
+    text-align: left;
+  }
+
+  /* Grillas */
+  .grid-titulares {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+
+  .grid-colaboradores {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+
+  @media (max-width: 820px) {
+    .grid-titulares,
+    .grid-colaboradores {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  /* Tarjetas */
+  .member-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-top: 3px solid var(--accent);
+    border-radius: 4px;
     padding: 1.5rem;
-    margin-bottom: 2rem;
-    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
   }
 
-  .team-img {
-    display: block;
-    margin-left: auto;
-    margin-right: auto;
-    width: 200px;
-    height: 200px;
-    object-fit: cover;
+  .member-card--collab {
+    border-top-color: #64748b;
+    padding: 1.25rem;
+  }
+
+  .member-head {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .member-photo {
+    width: 76px;
+    height: 76px;
     border-radius: 50%;
-    margin-bottom: 1rem;
-    border: 3px solid #0284c7;
+    object-fit: cover;
+    object-position: center top;
+    flex-shrink: 0;
+    border: 1px solid var(--line);
   }
 
-  .team-name {
-    color: #1a365d;
-    text-align: center;
-    font-size: 1.4rem;
-    margin-bottom: 0.2rem;
+  .member-card--collab .member-photo {
+    width: 64px;
+    height: 64px;
   }
 
-  .team-role {
-    color: #0284c7;
-    text-align: center;
-    font-weight: bold;
-    font-size: 1.1rem;
-    margin-bottom: 0.5rem;
+  .member-name {
+    margin: 0 0 0.2rem;
+    font-size: 1.08rem;
+    font-weight: 700;
+    color: var(--ink);
+    line-height: 1.25;
   }
 
-  .team-badge {
-    background-color: #f0f9ff;
-    color: #0369a1;
-    border: 1px solid #bae6fd;
-    padding: 0.3rem 0.8rem;
-    border-radius: 20px;
-    font-size: 0.9rem;
+  .member-role {
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--accent);
+    margin-bottom: 0.45rem;
+  }
+
+  .member-card--collab .member-role {
+    color: #334155;
+    font-size: 0.84rem;
+  }
+
+  .member-tag {
     display: inline-block;
-    margin-bottom: 1rem;
+    font-size: 0.74rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: var(--accent);
+    background: var(--accent-soft);
+    padding: 0.2rem 0.55rem;
+    border-radius: 2px;
   }
 
-  .badge-container {
-    text-align: center;
+  .member-card--collab .member-tag {
+    color: #334155;
+    background: #f1f5f9;
   }
 
-  /* Divisiones de sección */
-  .section-header {
-    border-bottom: 2px solid #0284c7;
-    padding-bottom: 0.5rem;
-    margin-top: 2rem;
-    margin-bottom: 1.5rem;
-    color: #0f172a;
+  .member-bio {
+    margin: 0;
+    font-size: 0.94rem;
+    color: #334155;
+    text-align: left;
   }
 
-  hr {
-    margin: 2.5rem 0;
-    border: 0;
-    border-top: 1px solid #ccc;
+  .member-card--collab .member-bio {
+    font-size: 0.9rem;
+  }
+
+  .member-links {
+    margin-top: 1rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid #e2e8f0;
+    font-size: 0.85rem;
+  }
+
+  .member-links a {
+    color: var(--accent);
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .member-links a:hover {
+    text-decoration: underline;
   }
 </style>
 
-<div class="bio-text">
-  <p>
-    En <b>Paleoambiente SpA</b> nos estructuramos como una <b>consultora boutique de expertos</b>. Nuestro equipo combina liderazgo académico de alto nivel con amplia experiencia operacional en el seguimiento de compromisos ambientales (RCA), tramitación ante el Consejo de Monumentos Nacionales (CMN) y control de obras en terreno.
-  </p>
-</div>
-
-<h2 class="section-header"><b>Profesionales Titulares (Acreditados Res. Ex. N° 650/2022 CMN)</b></h2>
-
-<!-- Tarjeta Manuel Rojas -->
-<div class="team-card">
-  <img src="/images/manu2.jpeg" alt="Dr. Manuel Rojas Manríquez" class="team-img">
-  <h3 class="team-name">Dr. Manuel Andrés Rojas Manríquez</h3>
-  <div class="team-role">Representante legal - Paleontólogo</div>
-  <div class="badge-container">
-    <span class="team-badge">Acreditado Res. Ex. N° 650/2022 CMN</span>
+<div class="team-page">
+  <div class="team-lead">
+    <p>
+      En <strong>Paleoambiente SpA</strong> operamos como una consultora boutique de especialidad. Integramos dirección científica acreditada con ejecución rigurosa en seguimiento de RCA, tramitación ante el Consejo de Monumentos Nacionales (CMN) y control operacional en obra.
+    </p>
   </div>
-  <p>
-    <b>Doctor en Ciencias Geológicas.</b> Especialista en paleontología general y paleoicnología. Cuenta con una sólida trayectoria científica y publicaciones especializadas en patrimonio paleobiológico. Asume la dirección técnica, patrocinio institucional y validación formal de estudios, líneas de base y reportes de monitoreo ante el CMN y la SMA.
-  </p>
-  <p style="text-align: center; margin-bottom: 0;">
-    🔗 <a href="https://www.researchgate.net/profile/Manuel-Rojas-Manriquez" target="_blank">Ver perfil académico en ResearchGate</a>
-  </p>
-</div>
 
-<!-- Tarjeta Carlos Asenjo -->
-<div class="team-card">
-  <img src="/images/monitoreo1.jpeg" alt="Carlos Asenjo Fernandoy" class="team-img">
-  <h3 class="team-name">Carlos Asenjo Fernandoy</h3>
-  <div class="team-role">Consultor on demand</div>
-  <div class="badge-container">
-    <span class="team-badge">Acreditado Res. Ex. N° 650/2022 CMN</span>
+  <div class="team-section-head">
+    <h2>Profesionales Titulares</h2>
+    <span class="team-section-note">Res. Ex. N° 650/2022 CMN</span>
   </div>
-  <p>
-    <b>Geólogo consultor independiente especialista en gestión de patrimonio paleontológico, estratigrafía y monitoreos ambientales en obras de infraestructura. Su área de investigación se centra en la paleobotánica aplicada al paleoclima y paleoicnología.
-  </p>
-  <p style="text-align: center; margin-bottom: 0;">
-    🔗 <a href="https://cl.linkedin.com/in/carlos-asenjo-fernandoy-3b3857155" target="_blank">Ver perfil en LinkedIn</a>
-  </p>
-</div>
 
-<h2 class="section-header"><b>Equipo Colaborador de Terreno y Especialistas Afines</b></h2>
+  <div class="grid-titulares">
+    <article class="member-card">
+      <div>
+        <div class="member-head">
+          <img src="/images/manu2.jpeg" alt="Dr. Manuel Andrés Rojas Manríquez" class="member-photo">
+          <div>
+            <h3 class="member-name">Dr. Manuel Andrés Rojas Manríquez</h3>
+            <div class="member-role">Representante Legal · Paleontólogo</div>
+            <span class="member-tag">Titular Acreditado CMN</span>
+          </div>
+        </div>
+        <p class="member-bio">
+          Doctor en Ciencias Geológicas, especialista en paleontología general y paleoicnología. Responsable de la dirección técnica, patrocinio institucional y validación formal de líneas de base, permisos y reportes ante el CMN y la SMA.
+        </p>
+      </div>
+      <div class="member-links">
+        <a href="https://www.researchgate.net/profile/Manuel-Rojas-Manriquez" target="_blank" rel="noopener">ResearchGate</a>
+      </div>
+    </article>
 
-<p class="bio-text">
-  Contamos con profesionales capacitados del área de las geociencias para la ejecución operativa de inspecciones semanales/diarias en terreno, dictación de charlas de inducción y levantamiento de fichas técnicas, actuando bajo la supervisión directa y visación del profesional titular acreditado.
-</p>
-
-<!-- Tarjeta Martina Dannenberg -->
-<div class="team-card">
-  <img src="/images/marti.jpeg" alt="Martina Dannenberg" class="team-img">
-  <h3 class="team-name">Martina Dannenberg Reyes</h3>
-  <div class="team-role">Geóloga Colaboradora de Terreno</div>
-  <div class="badge-container">
-    <span class="team-badge">Área Geología & Paleontología</span>
+    <article class="member-card">
+      <div>
+        <div class="member-head">
+          <img src="/images/monitoreo1.jpeg" alt="Carlos Asenjo Fernandoy" class="member-photo">
+          <div>
+            <h3 class="member-name">Carlos Asenjo Fernandoy</h3>
+            <div class="member-role">Consultor On Demand · Geólogo</div>
+            <span class="member-tag">Titular Acreditado CMN</span>
+          </div>
+        </div>
+        <p class="member-bio">
+          Geólogo consultor independiente especializado en gestión de patrimonio paleontológico, estratigrafía y monitoreos en infraestructura. Línea de investigación enfocada en paleobotánica aplicada al paleoclima y paleoicnología.
+        </p>
+      </div>
+      <div class="member-links">
+        <a href="https://cl.linkedin.com/in/carlos-asenjo-fernandoy-3b3857155" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </article>
   </div>
-  <p>
-    <b>Geóloga.</b> Especializada en inspecciones de superficie, estratigrafía de campo, control de frentes de excavación y dictación de charlas de inducción a personal de obra. Colaboradora de monitoreos paleontológicos.
-  </p>
-  <p style="text-align: center; margin-bottom: 0;">
-    🔗 <a href="https://cl.linkedin.com/in/martinadannenberg" target="_blank">Ver perfil en LinkedIn</a>
-  </p>
-</div>
 
-<!-- Tarjeta Mario Cárdenas -->
-<div class="team-card">
-  <img src="/images/mario.jpg" alt="Mario Cárdenas Gatica" class="team-img">
-  <h3 class="team-name">Mario Cárdenas Gatica, MSc</h3>
-  <div class="team-role">Geólogo Consultor- Especialista en Riesgos Geológicos, SIG y monitoreos paleontológicos</div>
-  <div class="badge-container">
-    <span class="team-badge">Área Geología, Riesgos & Paleontología</span>
+  <div class="team-section-head">
+    <h2>Equipo Colaborador y Especialistas</h2>
+    <span class="team-section-note">Terreno, SIG y Riesgos</span>
   </div>
-  <p>
-    <b>Geólogo (UNAB) con Máster en Geología Aplicada a la Ingeniería y el Medio Ambiente (Universidad de Zaragoza, España).</b> Especialista en riesgos geológicos y estabilidad de taludes mediante técnicas como fotogrametría, GNSS e InSAR, con manejo avanzado de ArcGIS Pro y QGIS. Ha trabajado como monitor paleontológico en la Línea 7 del Metro de Santiago y en parques eólicos y fotovoltaicos, elaborando cartografía SIG e informes PAS para el SEIA.
-  </p>
-</div>
 
-<!-- Tarjeta Jose Cabello (Agregado para completar el equipo que usas en cotizaciones) -->
-<div class="team-card">
-  <img src="/images/carlos6.jpg" alt="Jose Cabello" class="team-img">
-  <h3 class="team-name">Jose Cabello</h3>
-  <div class="team-role">Profesional Colaborador de Terreno</div>
-  <div class="badge-container">
-    <span class="team-badge">Área Geología & Paleontología</span>
-  </div>
-  <p>
-    Profesional del área de geociencias enfocado en la supervisión continua de frentes de movimiento de tierras, sistematización de registros de terreno y apoyo técnico en charlas de capacitación para trabajadores.
+  <p class="team-governance">
+    Todos los registros, inducciones y levantamientos en obra se ejecutan bajo supervisión directa y visación de los profesionales titulares acreditados.
   </p>
-</div>
 
-<!-- Tarjeta Jose Cabello (Agregado para completar el equipo que usas en cotizaciones) -->
-<div class="team-card">
-  <img src="/images/javi.jpeg" alt="Javiera Retamal" class="team-img">
-  <h3 class="team-name">Javiera Retamal</h3>
-  <div class="team-role">Profesional Colaborador de Terreno</div>
-  <div class="badge-container">
-    <span class="team-badge">Área Geología & Paleontología</span>
+  <div class="grid-colaboradores">
+    <article class="member-card member-card--collab">
+      <div>
+        <div class="member-head">
+          <img src="/images/marti.jpeg" alt="Martina Dannenberg Reyes" class="member-photo">
+          <div>
+            <h3 class="member-name">Martina Dannenberg Reyes</h3>
+            <div class="member-role">Geóloga Colaboradora de Terreno</div>
+            <span class="member-tag">Geología &amp; Paleontología</span>
+          </div>
+        </div>
+        <p class="member-bio">
+          Inspecciones de superficie, estratigrafía de campo, control de frentes de excavación, charlas de inducción y apoyo en monitoreos paleontológicos.
+        </p>
+      </div>
+      <div class="member-links">
+        <a href="https://cl.linkedin.com/in/martinadannenberg" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </article>
+
+    <article class="member-card member-card--collab">
+      <div>
+        <div class="member-head">
+          <img src="/images/mario.jpg" alt="Mario Cárdenas Gatica, MSc" class="member-photo">
+          <div>
+            <h3 class="member-name">Mario Cárdenas Gatica, MSc</h3>
+            <div class="member-role">Riesgos Geológicos, SIG y Monitoreo</div>
+            <span class="member-tag">UNAB · Univ. de Zaragoza</span>
+          </div>
+        </div>
+        <p class="member-bio">
+          Máster en Geología Aplicada a la Ingeniería y el Medio Ambiente. Estabilidad de taludes (fotogrametría, GNSS, InSAR), ArcGIS Pro/QGIS avanzados, monitoreo paleontológico (Línea 7 Metro, eólicos/fotovoltaicos) y cartografía/PAS SEIA.
+        </p>
+      </div>
+    </article>
+
+    <article class="member-card member-card--collab">
+      <div>
+        <div class="member-head">
+          <img src="/images/carlos6.jpg" alt="Jose Cabello" class="member-photo">
+          <div>
+            <h3 class="member-name">Jose Cabello</h3>
+            <div class="member-role">Profesional Colaborador de Terreno</div>
+            <span class="member-tag">Geología &amp; Paleontología</span>
+          </div>
+        </div>
+        <p class="member-bio">
+          Supervisión continua de movimientos de tierras, sistematización de registros de terreno y apoyo en capacitaciones a trabajadores.
+        </p>
+      </div>
+    </article>
+
+    <article class="member-card member-card--collab">
+      <div>
+        <div class="member-head">
+          <img src="/images/javi.jpeg" alt="Javiera Retamal" class="member-photo">
+          <div>
+            <h3 class="member-name">Javiera Retamal</h3>
+            <div class="member-role">Profesional Colaboradora de Terreno</div>
+            <span class="member-tag">Geología &amp; Paleontología</span>
+          </div>
+        </div>
+        <p class="member-bio">
+          Supervisión paleontológica continua en frentes de obra, líneas de base, sistematización de registros y charlas técnicas.
+        </p>
+      </div>
+    </article>
   </div>
-  <p>
-    Profesional del área de geociencias enfocado en la supervisión paleontológica continua de frentes de movimiento de tierras, sistematización de registros de terreno, líneas de base y apoyo técnico en charlas de capacitación para trabajadores.
-  </p>
 </div>
