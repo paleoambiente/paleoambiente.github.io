@@ -318,4 +318,44 @@ author_profile: true
       </div>
     </div>
   </article>
+
+  <!-- Tercera Noticia: Reforma Ley 17.288 / Proyecto de Ley de Patrimonio Cultural -->
+  <article class="news-card">
+    <div class="news-hero">
+      <div class="news-hero-content">
+        <div class="news-meta">
+          <span class="news-tag">Normativa</span>
+          <span class="news-date">Noviembre – Diciembre 2026</span>
+        </div>
+        <h2 class="news-title">
+          Reforma a la Ley N.º 17.288: en qué va el Proyecto de Ley de Patrimonio Cultural
+        </h2>
+        <p class="news-subtitle">
+          No es una resolución exenta ni un decreto: el cambio de fondo se tramita en el Senado (Boletín N.º 12.712-24), con movimientos normativos registrados en el último bimestre.
+        </p>
+      </div>
+
+      <div class="news-hero-media">
+        <img
+          src="https://placehold.co/800x520/0f4c81/ffffff?text=Ley+17.288+%7C+Bolet%C3%ADn+12.712-24"
+          alt="Tramitación legislativa del Proyecto de Ley de Patrimonio Cultural en Chile"
+        >
+      </div>
+    </div>
+
+    <div class="news-body">
+      <p>
+        La reforma estructural de la institucionalidad patrimonial en Chile corresponde al <strong>Proyecto de Ley de Patrimonio Cultural (Boletín N.º 12.712-24)</strong>, en segundo trámite constitucional en el Senado, con urgencias legislativas activadas en noviembre y diciembre de 2026. A la par, la ficha de la <strong>Ley N.º 17.288</strong> en Ley Chile (BCN) consigna actualizaciones normativas recientes (incluida una modificación del 1 de noviembre de 2026 y ajustes de permisos vinculados al D.O. del 17 de octubre de 2026).
+      </p>
+
+      <div class="news-actions">
+        <a href="https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=12712-24" target="_blank" rel="noopener" class="btn-primary">
+          Tramitación Boletín 12.712-24
+        </a>
+        <a href="https://www.bcn.cl/leychile/navegar?idNorma=28892" target="_blank" rel="noopener" class="btn-secondary">
+          Ley 17.288 en BCN
+        </a>
+      </div>
+    </div>
+  </article>
 </div>
