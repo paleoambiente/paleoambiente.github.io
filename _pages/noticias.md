@@ -223,7 +223,7 @@ author_profile: true
           <span class="news-date">Diciembre 2026</span>
         </div>
         <h2 class="news-title">
-          Paleoambiente SpA participa en la organización del VI Simposio Latinoamericano de Icnología (SLIC 2027)
+          El Doctor Manuel Rojas participa en la organización del VI Simposio Latinoamericano de Icnología (SLIC 2027)
         </h2>
         <p class="news-subtitle">
           El encuentro reunirá a especialistas internacionales en Concepción, Chile, consolidando el liderazgo técnico y científico de nuestro equipo en el estudio de trazas fósiles.
